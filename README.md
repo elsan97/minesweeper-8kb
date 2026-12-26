@@ -1,5 +1,11 @@
 # САПЁР, КОТОРЫЙ УМЕСТИЛСЯ В 8,2 КИЛОБАЙТА!!!
 
+![size](https://img.shields.io/github/size/elsan97/minesweeper-8kb/minesweeper?label=size&color=brightgreen)
+![language](https://img.shields.io/github/languages/top/elsan97/minesweeper-8kb?color=blue)
+![license](https://img.shields.io/github/license/elsan97/minesweeper-8kb)
+![release](https://img.shields.io/github/v/release/elsan97/minesweeper-8kb)
+![downloads](https://img.shields.io/github/downloads/elsan97/minesweeper-8kb/total)
+
 ### Зависимости:
 1. Linux (опционально)
 2. libX11
